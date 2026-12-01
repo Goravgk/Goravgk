@@ -1,16 +1,17 @@
-## Hi there 👋
+### Gorav Kodan
 
-<!--
-**Goravgk/Goravgk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student building backend and full-stack web apps with Python, Django, React, and PostgreSQL.
 
-Here are some ideas to get you started:
+**Projects:**
+- **Multi-Tenant Publishing Platform** — Isolated tenant workspaces, role-based permissions, and Dockerized setup built with Django, React, and PostgreSQL.
+- **Uptime Status Monitor** — Automated HTTP health checks, latency tracking, and incident alerts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:**
+- **Backend:** Python, Django, Django REST Framework
+- **Frontend:** React, JavaScript, HTML/CSS
+- **Database & Infra:** PostgreSQL, SQL, Docker, Git, Linux
+- **Data:** Pandas, NumPy, Matplotlib, Tableau
+
+**Links:**
+- LinkedIn: www.linkedin.com/in/goravkodan
+- Email: goravkodan1@gmail.com
