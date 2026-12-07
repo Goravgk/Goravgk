@@ -4,7 +4,6 @@ Final-year Computer Science student building backend and full-stack web apps wit
 
 **Projects:**
 - **Multi-Tenant Publishing Platform** — Isolated tenant workspaces, role-based permissions, and Dockerized setup built with Django, React, and PostgreSQL.
-- **Uptime Status Monitor** — Automated HTTP health checks, latency tracking, and incident alerts.
 
 **Stack:**
 - **Backend:** Python, Django, Django REST Framework
