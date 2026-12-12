@@ -48,4 +48,3 @@ I build secure, production-ready web applications with a focus on database-enfor
 
 - **LinkedIn:** [linkedin.com/in/goravkodan](https://www.linkedin.com/in/goravkodan/)
 - **Email:** [goravkodan1@gmail.com](mailto:goravkodan1@gmail.com)
-- **Phone:** +91 9588549032
